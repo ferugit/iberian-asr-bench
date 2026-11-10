@@ -1,0 +1,6 @@
+datasets>=4.0
+pandas
+requests
+tqdm
+soundfile
+librosa
